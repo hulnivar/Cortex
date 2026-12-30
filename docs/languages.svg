@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="140" viewBox="0 0 840 140" role="img" aria-label="Codebase Breakdown: Rust 51.5%, TypeScript 21.0%, Lua 14.4%, CSS 8.0%, HTML 5.1%">
+  <defs>
+    <clipPath id="bar-clip">
+      <rect x="24" y="58" width="792" height="14" rx="7" ry="7" />
+    </clipPath>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="839" height="139" rx="12" ry="12" fill="#0d1117" stroke="#30363d" />
+
+  <text x="24" y="34" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600">
+    Codebase Breakdown
+  </text>
+  <text x="816" y="34" text-anchor="end" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">
+    53,922 lines · 57 files (Desktop App + Embedded Ashita v4 Addon)
+  </text>
+
+  <g clip-path="url(#bar-clip)">
+    <rect x="24" y="58" width="407.9" height="14" fill="#dea584" />
+    <rect x="431.9" y="58" width="166.3" height="14" fill="#3178c6" />
+    <rect x="598.2" y="58" width="114.0" height="14" fill="#3b82f6" />
+    <rect x="712.2" y="58" width="63.4" height="14" fill="#a855f7" />
+    <rect x="775.6" y="58" width="40.4" height="14" fill="#e34c26" />
+  </g>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">
+    <circle cx="30" cy="102" r="5" fill="#dea584" />
+    <text x="42" y="106.5" fill="#e6edf3" font-weight="600">Rust <tspan fill="#8b949e" font-weight="400">51.5%</tspan></text>
+
+    <circle cx="176" cy="102" r="5" fill="#3178c6" />
+    <text x="188" y="106.5" fill="#e6edf3" font-weight="600">TypeScript <tspan fill="#8b949e" font-weight="400">21.0%</tspan></text>
+
+    <circle cx="362" cy="102" r="5" fill="#3b82f6" />
+    <text x="374" y="106.5" fill="#e6edf3" font-weight="600">Lua <tspan fill="#8b949e" font-weight="400">14.4%</tspan></text>
+
+    <circle cx="508" cy="102" r="5" fill="#a855f7" />
+    <text x="520" y="106.5" fill="#e6edf3" font-weight="600">CSS <tspan fill="#8b949e" font-weight="400">8.0%</tspan></text>
+
+    <circle cx="654" cy="102" r="5" fill="#e34c26" />
+    <text x="666" y="106.5" fill="#e6edf3" font-weight="600">HTML <tspan fill="#8b949e" font-weight="400">5.1%</tspan></text>
+  </g>
+</svg>
